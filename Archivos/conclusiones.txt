@@ -1,0 +1,16 @@
+CONCLUSIONES – PRUEBA DE CARGA LOGIN FAKESTOREAPI
+
+-El análisis de los resultados obtenidos a partir del archivo summary.csv permite concluir que el endpoint de login de FakestoreAPI presenta un comportamiento estable bajo el escenario de carga ejecutado.
+
+-Los tiempos de respuesta promedio y máximo se mantienen dentro de los límites definidos (1.5 segundos), y no se registraron errores durante la ejecución, alcanzando una tasa de error del 0%. Esto demuestra que el servicio es confiable y responde correctamente ante solicitudes concurrentes moderadas.
+
+-Sin embargo, el throughput alcanzado (5.16 TPS) se encuentra por debajo del objetivo de referencia de 20 TPS, lo que indica que la carga aplicada no fue suficiente para evaluar la capacidad máxima del sistema.
+
+-En conclusión, el endpoint cumple con los criterios de rendimiento y estabilidad para el nivel de carga aplicado, pero se recomienda incrementar progresivamente la concurrencia y duración de las pruebas para analizar la escalabilidad y el límite real del servicio.
+
+RECOMENDACIONES
+
+- Incrementar el número de usuarios concurrentes
+- Extender la duración de la prueba
+- Ejecutar pruebas incrementales hasta alcanzar el objetivo de 20 TPS
+- Analizar la relación entre concurrencia y throughput
